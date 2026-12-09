@@ -1,0 +1,11 @@
+map,algorithm,found,path_length,expanded,max_frontier,time_ms
+0_design,BFS,True,13,32,4,0.0321
+0_design,DFS,True,13,31,7,0.0386
+1_open,BFS,True,12,48,6,0.0506
+1_open,DFS,True,42,43,36,0.0605
+2_maze,BFS,True,16,54,5,0.0534
+2_maze,DFS,True,38,44,7,0.0552
+3_no_path,BFS,False,,21,5,0.0213
+3_no_path,DFS,False,,21,12,0.0285
+4_large,BFS,True,58,635,28,0.6822
+4_large,DFS,True,246,600,192,0.8757
